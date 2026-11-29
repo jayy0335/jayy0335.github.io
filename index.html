@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jazib Ali Khan — AI Engineer | Agentic AI, RAG &amp; Computer Vision</title>
+  <meta name="description" content="Jazib Ali Khan is an AI Engineer from Karachi building agentic AI systems, RAG and vector-search pipelines, and computer vision solutions with LangGraph, LangChain, CrewAI and AWS." />
+  <meta name="author" content="Jazib Ali Khan" />
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="canonical" href="https://jayy0335.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jazib Ali Khan — AI Engineer" />
+  <meta property="og:description" content="Agentic AI, RAG, vector search and computer vision — built for real products." />
+  <meta property="og:url" content="https://jayy0335.github.io/" />
+  <meta property="og:image" content="https://jayy0335.github.io/assets/images/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0e1a'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%236ee7f9'%3EJK%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <script>
+    /* set theme before paint to avoid a flash */
+    try {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jazib Ali Khan",
+    "jobTitle": "AI Engineer",
+    "worksFor": { "@type": "Organization", "name": "7CTECH" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Karachi" },
+    "url": "https://jayy0335.github.io/",
+    "image": "https://jayy0335.github.io/assets/images/profile.jpg",
+    "sameAs": ["https://github.com/jayy0335", "https://www.linkedin.com/in/jazibalikhan/"],
+    "knowsAbout": ["Agentic AI", "LangGraph", "LangChain", "CrewAI", "RAG", "Vector Databases", "Computer Vision", "AWS", "Python"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#home" class="brand" aria-label="Jazib Ali Khan — home">
+        <span class="brand__mark">JK</span>
+        <span class="brand__name">Jazib Ali Khan</span>
+      </a>
+
+      <nav id="site-nav" class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#education">Education</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact" class="nav__cta-mobile">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">Hire me</a>
+        <button class="icon-btn nav__burger" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"><span class="orb orb--a"></span><span class="orb orb--b"></span></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="pulse"></span> Open to opportunities · Karachi, Pakistan</p>
+          <h1>
+            Hi, I'm <span class="grad">Jazib Ali Khan</span>.<br />
+            I build <span class="rotator" aria-live="polite"><span id="rotator-word">agentic AI systems</span></span>
+          </h1>
+          <p class="lead">
+            AI Engineer at 7CTECH turning LLMs, vector search and computer vision into production-ready
+            e-commerce products — backed by a data-analytics foundation in ETL, BI and AWS.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View my work
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="assets/docs/Jazib_Ali_Khan_AI_Engineer_Resume.pdf" class="btn btn--ghost" download>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn--text">Let's talk</a>
+          </div>
+          <ul class="hero__social" aria-label="Social links">
+            <li><a href="https://github.com/jayy0335" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/jazibalikhan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+            <li><a href="mailto:jazibkhan1212@gmail.com" aria-label="Send an email">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="portrait">
+            <img src="assets/images/profile.jpg" alt="Portrait of Jazib Ali Khan" width="720" height="806" fetchpriority="high" />
+          </div>
+          <div class="float-chip float-chip--1"><span class="dot"></span> LangGraph</div>
+          <div class="float-chip float-chip--2"><span class="dot dot--b"></span> RAG &amp; Vector Search</div>
+          <div class="float-chip float-chip--3"><span class="dot dot--c"></span> Computer Vision</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <dl class="stats">
+          <div class="stat"><dt>Years in data &amp; AI</dt><dd><span data-count="3" data-suffix="+">3+</span></dd></div>
+          <div class="stat"><dt>AI &amp; data projects</dt><dd><span data-count="16" data-suffix="+">16+</span></dd></div>
+          <div class="stat"><dt>Certifications</dt><dd><span data-count="7">7</span></dd></div>
+          <div class="stat"><dt>Vector DBs used</dt><dd><span data-count="3">3</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="section__head reveal">
+          <p class="kicker">About me</p>
+          <h2>From data analyst to AI engineer</h2>
+        </div>
+        <div class="about__body reveal">
+          <p>
+            I'm an AI Engineer at <strong>7CTECH</strong>, where I design LLM-powered systems for e-commerce:
+            multi-agent customer support on LangGraph, SAM3-based computer vision for apparel, and
+            vector-search pipelines on ClickHouse and Qdrant that handle millions of product records.
+          </p>
+          <p>
+            Before moving into AI I spent almost two years as a <strong>Data Analyst at SnappRetail</strong>,
+            building ETL processes, Tableau dashboards and AWS infrastructure. That background shapes how I work
+            today — I care about clean data, measurable results, cost-efficient inference and automation that
+            keeps running without hand-holding.
+          </p>
+          <ul class="about__facts">
+            <li><span>Based in</span> Karachi, Sindh, Pakistan</li>
+            <li><span>Currently</span> AI Engineer · 7CTECH (since May 2025)</li>
+            <li><span>Focus</span> Agentic AI · RAG · Vector search · Computer vision</li>
+            <li><span>Education</span> MCS, University of Karachi (UBIT)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Technical skills</p>
+          <h2>Tools I build with</h2>
+          <p class="section__sub">A stack covering the full path from raw data to a deployed AI product.</p>
+        </div>
+
+        <div class="skills">
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">🤖</span> AI &amp; LLM Frameworks</h3>
+            <ul class="tags"><li>LangChain</li><li>LangGraph</li><li>CrewAI</li><li>LiteLLM</li><li>MCP Client/Server</li><li>OpenClaw</li><li>ClaudeCode</li><li>RAG Systems</li><li>LLMs</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">🧠</span> ML &amp; Computer Vision</h3>
+            <ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>OpenCV</li><li>Pandas</li><li>NumPy</li><li>SAM3</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">🗄️</span> Databases &amp; Vector Stores</h3>
+            <ul class="tags"><li>Qdrant</li><li>Pinecone</li><li>ClickHouse</li><li>PostgreSQL</li><li>MySQL</li><li>Oracle</li><li>SQL Server</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">☁️</span> Cloud &amp; DevOps</h3>
+            <ul class="tags"><li>AWS (EC2, S3, RDS, Lambda)</li><li>CodePipeline</li><li>Docker</li><li>CI/CD</li><li>Linux</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">📊</span> Data &amp; Analytics</h3>
+            <ul class="tags"><li>ETL</li><li>EDA</li><li>Data Warehousing</li><li>Tableau</li><li>Power BI</li><li>MS Excel</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">⚙️</span> Languages &amp; Automation</h3>
+            <ul class="tags"><li>Python</li><li>SQL</li><li>FastAPI</li><li>N8N</li><li>Playwright</li><li>Selenium</li><li>Streamlit</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Professional experience</p>
+          <h2>Where I've worked</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__meta">
+              <span class="timeline__date">May 2025 — Present</span>
+              <span class="badge">Current</span>
+            </div>
+            <div class="card timeline__card">
+              <h3>AI Engineer <span class="at">· 7CTECH</span></h3>
+              <p class="muted">Karachi, Pakistan</p>
+              <ul class="checklist">
+                <li><strong>Agentic AI customer support</strong> — LangGraph multi-agent workflow (intent detection, classification, orchestration, response generation) with prompt caching for cost-efficient accuracy.</li>
+                <li><strong>SmartCrop AI</strong> — Meta SAM3 category-aware segmentation producing apparel embeddings for similarity search.</li>
+                <li><strong>Vector search at scale</strong> — ClickHouse embedding pipeline for millions of products, plus a Qdrant-backed semantic recommendation engine.</li>
+                <li><strong>LLM cost optimisation</strong> — prompt caching for Gemini that removes redundant prompt generation on long, repetitive inputs.</li>
+                <li><strong>Data pipelines</strong> — multi-platform scraping and LLM extraction of fabric compositions (CrewAI, Playwright, Selenium, Pydantic); Gemini-based image tagging.</li>
+                <li><strong>DevOps</strong> — zero-touch CI/CD with AWS CodePipeline, CodeBuild, CodeDeploy, ECR and EC2.</li>
+              </ul>
+              <a class="link-arrow" href="#projects" data-filter-jump="All">See the projects →</a>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__meta">
+              <span class="timeline__date">Jul 2023 — Apr 2025</span>
+            </div>
+            <div class="card timeline__card">
+              <h3>Data Analyst <span class="at">· SnappRetail</span></h3>
+              <p class="muted">Karachi, Pakistan</p>
+              <ul class="checklist">
+                <li>Designed ETL processes loading multi-source data into a centralised data warehouse.</li>
+                <li>Built interactive Tableau dashboards and custom visualisations for KPIs and business trends.</li>
+                <li>Optimised database performance with indexing, query optimisation and efficient data structuring.</li>
+                <li>Designed, deployed and managed AWS infrastructure (EC2, S3, RDS, Lambda).</li>
+                <li>Maintained Pepsico reports, validating regional data in Excel and Tableau, and ran market and consumer-insight analysis.</li>
+                <li>Automated daily report distribution — pulling from Tableau, applying filters and emailing customised reports, deployed on AWS with Linux.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Featured projects</p>
+          <h2>Work I'm proud of</h2>
+          <p class="section__sub">Click any project for the full breakdown and screenshots.</p>
+        </div>
+        <div class="featured" id="featured-grid"></div>
+
+        <div class="section__head section__head--spaced reveal">
+          <p class="kicker">All projects &amp; case studies</p>
+          <h2>Explore everything</h2>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects by category"></div>
+        <div class="grid" id="project-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">What I offer</p>
+          <h2>How I can help your team</h2>
+        </div>
+        <div class="services">
+          <article class="card service reveal"><span class="service__num">01</span><h3>Agentic AI &amp; LLM Applications</h3><p>Multi-agent workflows, tool-using agents and MCP integrations built on LangGraph, LangChain and CrewAI — with prompt engineering and caching to keep cost under control.</p></article>
+          <article class="card service reveal"><span class="service__num">02</span><h3>RAG &amp; Semantic Search</h3><p>Embedding pipelines, vector databases (Qdrant, Pinecone, ClickHouse) and retrieval systems that answer from your own data.</p></article>
+          <article class="card service reveal"><span class="service__num">03</span><h3>Computer Vision Pipelines</h3><p>Segmentation, image analysis and tagging for product catalogues, producing embeddings ready for similarity search and recommendations.</p></article>
+          <article class="card service reveal"><span class="service__num">04</span><h3>Voice &amp; Automation Agents</h3><p>Real-time voice systems with FastAPI and WebSockets, plus personal and business automation agents that work through WhatsApp, email and calendars.</p></article>
+          <article class="card service reveal"><span class="service__num">05</span><h3>Data Pipelines &amp; Analytics</h3><p>ETL, web-scraping with LLM extraction, warehousing, and Tableau / Power BI dashboards that turn raw data into decisions.</p></article>
+          <article class="card service reveal"><span class="service__num">06</span><h3>Cloud &amp; CI/CD on AWS</h3><p>Dockerised, zero-touch deployments with CodePipeline, CodeBuild, CodeDeploy, ECR and EC2.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section--alt" id="education">
+      <div class="container edu">
+        <div>
+          <div class="section__head reveal"><p class="kicker">Education</p><h2>Academic background</h2></div>
+          <div class="card edu__card reveal">
+            <span class="edu__years">Jan 2021 — Jan 2023</span>
+            <h3>Master's in Computer Science (MCS)</h3>
+            <p class="muted">Karachi University, UBIT</p>
+          </div>
+          <div class="card edu__card reveal">
+            <span class="edu__years">2016 — 2019</span>
+            <h3>Bachelor of Science (BSc)</h3>
+            <p class="muted">Karachi University</p>
+          </div>
+        </div>
+        <div>
+          <div class="section__head reveal"><p class="kicker">Certifications</p><h2>Continuous learning</h2></div>
+          <ul class="certs reveal">
+            <li><span class="cert__icon">🎓</span> Stanford University — Deep Learning Specialization</li>
+            <li><span class="cert__icon">📈</span> IBM — Data Analysis with Python</li>
+            <li><span class="cert__icon">☁️</span> Data Analytics and Databases on AWS</li>
+            <li><span class="cert__icon">🐍</span> Google Analytics — Python Basic for Data Analysis</li>
+            <li><span class="cert__icon">📊</span> Data Visualization with Power BI</li>
+            <li><span class="cert__icon">🖥️</span> Tableau</li>
+            <li><span class="cert__icon">🗄️</span> MySQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GITHUB ============ -->
+    <section class="section" id="github">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Open source &amp; community</p>
+          <h2>GitHub &amp; LinkedIn</h2>
+          <p class="section__sub">Live data from my public GitHub profile.</p>
+        </div>
+        <div class="gh">
+          <div class="card gh__profile reveal">
+            <div class="gh__head">
+              <img id="gh-avatar" src="assets/images/profile.jpg" alt="" width="64" height="64" />
+              <div><h3 id="gh-name">jayy0335</h3><a href="https://github.com/jayy0335" target="_blank" rel="noopener noreferrer">@jayy0335</a></div>
+            </div>
+            <dl class="gh__stats">
+              <div><dt>Repositories</dt><dd id="gh-repos">—</dd></div>
+              <div><dt>Followers</dt><dd id="gh-followers">—</dd></div>
+              <div><dt>Following</dt><dd id="gh-following">—</dd></div>
+            </dl>
+            <div class="gh__links">
+              <a class="btn btn--primary btn--sm" href="https://github.com/jayy0335" target="_blank" rel="noopener noreferrer">Follow on GitHub</a>
+              <a class="btn btn--ghost btn--sm" href="https://www.linkedin.com/in/jazibalikhan/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+            </div>
+          </div>
+          <div class="gh__repos reveal">
+            <h3 class="gh__title">Recently updated repositories</h3>
+            <ul id="gh-repo-list" class="repo-list"><li class="repo repo--empty">Loading repositories…</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="container contact">
+        <div class="reveal">
+          <p class="kicker">Contact</p>
+          <h2>Let's build something intelligent</h2>
+          <p class="section__sub">Hiring, freelancing or just exploring an idea? Send a message and I'll get back to you.</p>
+          <ul class="contact__list">
+            <li><span>Email</span><a href="mailto:jazibkhan1212@gmail.com">jazibkhan1212@gmail.com</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jazibalikhan/" target="_blank" rel="noopener noreferrer">linkedin.com/in/jazibalikhan</a></li>
+            <li><span>GitHub</span><a href="https://github.com/jayy0335" target="_blank" rel="noopener noreferrer">github.com/jayy0335</a></li>
+            <li><span>Location</span>Karachi, Sindh, Pakistan</li>
+          </ul>
+        </div>
+
+        <form class="card form reveal" id="contact-form" novalidate>
+          <label>Name<input type="text" name="name" autocomplete="name" required /></label>
+          <label>Email<input type="email" name="email" autocomplete="email" required /></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn--primary">Send message</button>
+          <p class="form__note" id="form-note" role="status">This opens your email app with the message pre-filled.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Jazib Ali Khan. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT DETAIL DIALOG ============ -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal__panel">
+      <button class="icon-btn modal__close" type="button" id="modal-close" aria-label="Close project details">✕</button>
+      <div class="modal__gallery" id="modal-gallery"></div>
+      <div class="modal__body">
+        <p class="kicker" id="modal-meta"></p>
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <h4>Key capabilities</h4>
+        <ul class="checklist" id="modal-points"></ul>
+        <h4>Tech stack</h4>
+        <ul class="tags" id="modal-stack"></ul>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
