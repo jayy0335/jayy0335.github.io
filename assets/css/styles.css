@@ -334,3 +334,28 @@ body.is-locked { overflow: hidden; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Advanced effects ---------- */
+#bg-canvas { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+#cursor-glow { position: fixed; top: 0; left: 0; width: 400px; height: 400px; z-index: 0; pointer-events: none; border-radius: 50%; opacity: 0; transition: opacity .4s;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 16%, transparent), transparent 65%); will-change: transform; }
+.section--alt { background: color-mix(in srgb, var(--bg-alt) 72%, transparent); }
+.hero__bg { z-index: 0; }
+.section, .hero, .footer { position: relative; z-index: 1; }
+/* card spotlight */
+.card { position: relative; will-change: transform; }
+.card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%); }
+.card:hover::before { opacity: 1; }
+.pcard, .skill, .service { transition: transform .15s ease-out, border-color .3s, box-shadow .3s; }
+.btn--primary, .hero__social a { transition: transform .15s ease-out, box-shadow .2s, background .2s, border-color .2s, color .2s; }
+.portrait { transition: transform .2s ease-out; }
+/* animated gradient on headline name */
+.grad { background-size: 220% 100%; animation: shine 6s ease-in-out infinite alternate; }
+@keyframes shine { to { background-position: 100% 0; } }
+/* animated gradient ring on featured cards */
+.featured .pcard { border-color: transparent; background:
+  linear-gradient(var(--surface), var(--surface)) padding-box,
+  linear-gradient(135deg, color-mix(in srgb, var(--accent) 55%, transparent), var(--border) 40%, color-mix(in srgb, var(--accent-2) 55%, transparent)) border-box; }
+.timeline::before { background: linear-gradient(var(--accent), var(--accent-2), transparent); }
+@media (max-width: 900px) { #cursor-glow { display: none; } }
