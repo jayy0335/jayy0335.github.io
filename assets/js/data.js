@@ -1,11 +1,24 @@
 /* =========================================================
-   PORTFOLIO DATA — single source of truth for projects.
+   PORTFOLIO DATA: single source of truth for projects.
    All content comes from Jazib's resume. To add a project:
    copy one object, give it a unique `slug`, and drop images in
    assets/images/projects/<slug>/  (cover.webp, 01.webp, 02.webp ...)
    ========================================================= */
 window.PORTFOLIO = {
   github: "jayy0335",
+
+  /* Certificates: each card opens "url" in a new tab. Rename titles here once you know the exact course names. */
+  certificates: [
+    { title: "Supervised Machine Learning: Regression and Classification", issuer: "DeepLearning.AI on Coursera", url: "https://www.coursera.org/account/accomplishments/verify/N7P8IB56PM18" },
+    { title: "Advanced Learning Algorithms", issuer: "DeepLearning.AI on Coursera", url: "https://www.coursera.org/account/accomplishments/verify/H7LGPN0W6THL" },
+    { title: "Data Analysis with Python: From Raw Data to Insights", issuer: "IBM on Coursera", url: "https://www.coursera.org/account/accomplishments/verify/F5CGP564MP34" },
+    { title: "Data Analysis with Python (badge)", issuer: "Coursera on Credly", url: "https://www.credly.com/badges/41f34648-63f0-43d4-9bf6-8eab591f6773/linked_in_profile" },
+    { title: "Claude Academy completion badge (1 of 3)", issuer: "Claude Academy", url: "https://academy.claude.com/verify/7ad47341c8e1ee3533498c76241f78c6" },
+    { title: "Claude Academy completion badge (2 of 3)", issuer: "Claude Academy", url: "https://academy.claude.com/verify/13e8ea0017284c961e89651e8d6a7449" },
+    { title: "Claude Academy completion badge (3 of 3)", issuer: "Claude Academy", url: "https://academy.claude.com/verify/3320b87c469de3822fa8d14ea1886071" },
+    { title: "HackerRank skill certificate", issuer: "HackerRank", url: "https://www.hackerrank.com/certificates/172c14d845d2" },
+    { title: "Udemy course certificate", issuer: "Udemy", url: "https://www.udemy.com/certificate/UC-ecaede45-4d3f-4cba-815e-5de394b1f495/" }
+  ],
 
   categories: ["All", "Agentic AI", "RAG & Search", "Computer Vision", "Voice", "LLM Apps", "Data & DevOps", "ML"],
 
@@ -147,7 +160,7 @@ window.PORTFOLIO = {
       summary:
         "Zero-touch deployments: every GitHub commit is built, containerised, pushed to ECR and deployed to EC2.",
       description:
-        "A fully automated pipeline using AWS CodePipeline, CodeBuild and CodeDeploy, integrated with GitHub. Docker images are built via a custom buildspec.yaml, pushed to Amazon ECR and deployed to EC2 using appspec.yaml and shell scripts — zero-touch deployment after each commit.",
+        "A fully automated pipeline using AWS CodePipeline, CodeBuild and CodeDeploy, integrated with GitHub. Docker images are built via a custom buildspec.yaml, pushed to Amazon ECR and deployed to EC2 using appspec.yaml and shell scripts, so each commit deploys with no manual steps.",
       highlights: [
         "CodePipeline + CodeBuild + CodeDeploy wired to GitHub",
         "Docker images built via custom buildspec.yaml and pushed to ECR",
@@ -252,7 +265,7 @@ window.PORTFOLIO = {
     },
     {
       slug: "agents-voice",
-      title: "Agent's Voice — Final Year Project",
+      title: "Agent's Voice (final year project)",
       category: "Voice",
       context: "Academic project",
       summary:

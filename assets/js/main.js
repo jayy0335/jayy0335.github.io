@@ -87,7 +87,7 @@
   } else { reveals.forEach(function (r) { r.classList.add("is-visible"); }); }
 
   /* ---------- Hero: rotating words ---------- */
-  var words = ["agentic AI systems", "RAG & vector search", "computer vision pipelines", "LLM-powered products"];
+  var words = ["agentic AI systems", "RAG and vector search", "computer vision pipelines", "LLM applications"];
   var rw = $("#rotator-word");
   if (rw && !reduceMotion) {
     var wi = 0;
@@ -133,7 +133,7 @@
     media.appendChild(ph);
     if (tag) media.appendChild(el("span", { class: "pcard__tag", text: tag }));
     loadImage(imgBase(p, "cover"), function (src) {
-      var im = el("img", { src: src, alt: p.title + " — project screenshot", loading: "lazy", decoding: "async" });
+      var im = el("img", { src: src, alt: p.title + " project screenshot", loading: "lazy", decoding: "async" });
       media.insertBefore(im, ph); ph.remove();
     });
     return media;
@@ -224,12 +224,28 @@
   $("#modal-close").addEventListener("click", closeModal);
   modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); }); /* backdrop click */
 
+  /* ---------- Certificates: each card opens the credential in a new tab ---------- */
+  (function certs() {
+    var grid = $("#cert-grid"); if (!grid) return;
+    var arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+    DATA.certificates.forEach(function (c) {
+      var go = el("span", { class: "cert__go" }); go.appendChild(el("span", { text: "Open certificate" })); go.insertAdjacentHTML("beforeend", arrow);
+      var a = el("a", { class: "card cert", href: c.url, target: "_blank", rel: "noopener noreferrer", "aria-label": c.title + ", " + c.issuer + " (opens in a new tab)" }, [
+        el("span", { class: "cert__issuer", text: c.issuer }),
+        el("span", { class: "cert__title", text: c.title }),
+        go
+      ]);
+      grid.appendChild(el("li", { class: "reveal is-visible" }, [a]));
+    });
+    var n = $("#cert-count"); if (n) n.textContent = DATA.certificates.length;
+  })();
+
   /* ---------- GitHub (public API, graceful fallback) ---------- */
   (function github() {
     var user = DATA.github, list = $("#gh-repo-list");
     function fallback() {
       list.textContent = "";
-      list.appendChild(el("li", { class: "repo repo--empty", text: "Couldn't load repositories right now — please visit my GitHub profile directly." }));
+      list.appendChild(el("li", { class: "repo repo--empty", text: "Couldn't load the repositories. Please visit my GitHub profile directly." }));
     }
     fetch("https://api.github.com/users/" + user)
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
@@ -261,7 +277,7 @@
       }).catch(fallback);
   })();
 
-  /* ---------- Contact form (mailto — works on static hosting) ---------- */
+  /* ---------- Contact form (mailto, works on static hosting) ---------- */
   var form = $("#contact-form"), note = $("#form-note");
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -271,7 +287,7 @@
       f[k].setAttribute("aria-invalid", String(bad)); if (bad) ok = false;
     });
     if (!ok) { note.textContent = "Please fill in all fields with valid details."; return; }
-    var body = f.message.value.trim() + "\n\n— " + f.name.value.trim() + " (" + f.email.value.trim() + ")";
+    var body = f.message.value.trim() + "\n\nFrom " + f.name.value.trim() + " (" + f.email.value.trim() + ")";
     location.href = "mailto:jazibkhan1212@gmail.com?subject=" + encodeURIComponent("Portfolio enquiry from " + f.name.value.trim()) + "&body=" + encodeURIComponent(body);
     note.textContent = "Opening your email app… if nothing happens, write to jazibkhan1212@gmail.com directly.";
   });

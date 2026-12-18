@@ -359,3 +359,17 @@ body.is-locked { overflow: hidden; }
   linear-gradient(135deg, color-mix(in srgb, var(--accent) 55%, transparent), var(--border) 40%, color-mix(in srgb, var(--accent-2) 55%, transparent)) border-box; }
 .timeline::before { background: linear-gradient(var(--accent), var(--accent-2), transparent); }
 @media (max-width: 900px) { #cursor-glow { display: none; } }
+
+/* ---------- Certificates ---------- */
+.edu { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.edu__card { margin: 0; }
+.cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.cert { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px; }
+.cert:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.cert__issuer { font: 500 .74rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.cert__title { font: 600 1.05rem/1.35 var(--font-head); }
+.cert__go { margin-top: auto; padding-top: 10px; display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; font-weight: 600; color: var(--muted); transition: color .2s, gap .2s; }
+.cert:hover .cert__go { color: var(--accent); gap: 10px; }
+.cert-also { margin-top: 28px; color: var(--muted); font-size: .92rem; max-width: 80ch; }
+@media (max-width: 1024px) { .cert-grid { grid-template-columns: repeat(2, 1fr); } .nav__links a { padding: 8px 8px; font-size: .88rem; } }
+@media (max-width: 620px) { .cert-grid, .edu { grid-template-columns: 1fr; } }
