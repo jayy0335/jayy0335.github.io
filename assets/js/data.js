@@ -1,5 +1,5 @@
 /* =========================================================
-   PORTFOLIO DATA: single source of truth for projects.
+   PORTFOLIO DATA, single source of truth for projects.
    All content comes from Jazib's resume. To add a project:
    copy one object, give it a unique `slug`, and drop images in
    assets/images/projects/<slug>/  (cover.webp, 01.webp, 02.webp ...)
@@ -160,7 +160,7 @@ window.PORTFOLIO = {
       summary:
         "Zero-touch deployments: every GitHub commit is built, containerised, pushed to ECR and deployed to EC2.",
       description:
-        "A fully automated pipeline using AWS CodePipeline, CodeBuild and CodeDeploy, integrated with GitHub. Docker images are built via a custom buildspec.yaml, pushed to Amazon ECR and deployed to EC2 using appspec.yaml and shell scripts, so each commit deploys with no manual steps.",
+        "A fully automated pipeline using AWS CodePipeline, CodeBuild and CodeDeploy, integrated with GitHub. Docker images are built via a custom buildspec.yaml, pushed to Amazon ECR and deployed to EC2 using appspec.yaml and shell scripts, giving zero-touch deployment after each commit.",
       highlights: [
         "CodePipeline + CodeBuild + CodeDeploy wired to GitHub",
         "Docker images built via custom buildspec.yaml and pushed to ECR",
@@ -265,7 +265,7 @@ window.PORTFOLIO = {
     },
     {
       slug: "agents-voice",
-      title: "Agent's Voice (final year project)",
+      title: "Agent's Voice: Final Year Project",
       category: "Voice",
       context: "Academic project",
       summary:

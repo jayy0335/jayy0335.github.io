@@ -87,7 +87,7 @@
   } else { reveals.forEach(function (r) { r.classList.add("is-visible"); }); }
 
   /* ---------- Hero: rotating words ---------- */
-  var words = ["agentic AI systems", "RAG and vector search", "computer vision pipelines", "LLM applications"];
+  var words = ["agentic AI systems", "RAG & vector search", "computer vision pipelines", "LLM-powered products"];
   var rw = $("#rotator-word");
   if (rw && !reduceMotion) {
     var wi = 0;
@@ -245,7 +245,7 @@
     var user = DATA.github, list = $("#gh-repo-list");
     function fallback() {
       list.textContent = "";
-      list.appendChild(el("li", { class: "repo repo--empty", text: "Couldn't load the repositories. Please visit my GitHub profile directly." }));
+      list.appendChild(el("li", { class: "repo repo--empty", text: "Couldn't load repositories right now, please visit my GitHub profile directly." }));
     }
     fetch("https://api.github.com/users/" + user)
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
