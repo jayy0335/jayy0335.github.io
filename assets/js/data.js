@@ -7,6 +7,12 @@
 window.PORTFOLIO = {
   github: "jayy0335",
 
+  /* GitHub section settings.
+     hideRepos: repo names that must NOT appear on the site (exact names, case does not matter).
+     onlyRepos: if you list names here, ONLY these repos appear (leave empty [] to show all except hidden ones). */
+  hideRepos: ["jayy0335.github.io", "Jayy0335", "Simple-Chatbot"],
+  onlyRepos: ["CrewAI-Multi-Agent-Research-System", "Rag-Based-QA-System","Patient_Registration_System"],
+
   /* Certificates: each card opens "url" in a new tab. Rename titles here once you know the exact course names. */
   certificates: [
     { title: "Supervised Machine Learning: Regression and Classification", issuer: "DeepLearning.AI on Coursera", url: "https://www.coursera.org/account/accomplishments/verify/N7P8IB56PM18" },

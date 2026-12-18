@@ -256,10 +256,16 @@
         $("#gh-following").textContent = u.following;
         if (u.avatar_url) $("#gh-avatar").src = u.avatar_url + "&s=128";
       }).catch(function () {});
-    fetch("https://api.github.com/users/" + user + "/repos?sort=updated&per_page=6")
+    fetch("https://api.github.com/users/" + user + "/repos?sort=updated&per_page=100")
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(function (repos) {
-        repos = repos.filter(function (r) { return !r.fork; }).slice(0, 5);
+        var hide = (DATA.hideRepos || []).map(function (n) { return n.toLowerCase(); });
+        var only = (DATA.onlyRepos || []).map(function (n) { return n.toLowerCase(); });
+        repos = repos.filter(function (r) {
+          var n = r.name.toLowerCase();
+          if (r.fork || hide.indexOf(n) !== -1) return false;
+          return !only.length || only.indexOf(n) !== -1;
+        }).slice(0, 5);
         list.textContent = "";
         if (!repos.length) { list.appendChild(el("li", { class: "repo repo--empty", text: "No public repositories to show yet." })); return; }
         repos.forEach(function (r) {
