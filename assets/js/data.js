@@ -30,6 +30,25 @@ window.PORTFOLIO = {
 
   projects: [
     {
+      slug: "kinetic-ai-workflow-platform",
+      title: "Kinetic AI Workflow Platform",
+      category: "Agentic AI",
+      context: "Personal project",
+      featured: true,
+      summary:
+        "A no-code AI agent platform where users build automated workflows in a drag-and-drop editor or with natural language prompts.",
+      description:
+        "A no-code AI agent platform that I developed and deployed. Users build automated workflows through a visual drag-and-drop editor and natural language prompts. LLM-powered agents work with web search, file handling, HTTP APIs, webhooks and long-term memory. The platform supports real-time tool calling, streaming responses, workflow validation and human-controlled execution.",
+      highlights: [
+        "Visual drag-and-drop workflow editor plus natural language prompts",
+        "Agents with web search, file handling, HTTP APIs, webhooks and long-term memory",
+        "Real-time tool calling and streaming responses",
+        "Workflow validation and human-controlled execution",
+        "Works with several LLM providers: Ollama, Anthropic, Gemini and DeepSeek"
+      ],
+      stack: ["FastAPI", "Vue 3", "SQLite", "Docker", "MCP", "Ollama", "Anthropic", "Gemini", "DeepSeek"]
+    },
+    {
       slug: "agentic-customer-support",
       title: "Agentic AI Customer Support System",
       category: "Agentic AI",
@@ -85,8 +104,7 @@ window.PORTFOLIO = {
       title: "AI Voice Ordering Agent",
       category: "Voice",
       context: "Personal project",
-      featured: true,
-      summary:
+            summary:
         "A real-time, low-latency voice system for human-like call handling and accurate order processing.",
       description:
         "A real-time voice system built on FastAPI and WebSockets that handles calls in a human-like way. AI intent recognition combined with a state-driven flow keeps order processing accurate.",

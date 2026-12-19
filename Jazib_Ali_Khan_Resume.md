@@ -36,6 +36,7 @@
 
 ## Projects
 
+- **Kinetic AI Workflow Platform:** Developed and deployed a no-code AI agent platform enabling users to build automated workflows through a visual drag-and-drop editor and natural language prompts. Integrated LLM-powered agents with web search, file handling, HTTP APIs, webhooks, and long-term memory. Implemented real-time tool calling, streaming responses, workflow validation, and human-controlled execution.
 - **MCP Client Development with LangChain:** Built a Python-based MCP client integrating external tools and data sources into LLM workflows. Used a Multi-Server MCP Client for a multi-server architecture and a ReAct agent with LangChain to dynamically invoke MCP servers (e.g., weather insights, data retrieval). Applied asynchronous execution, environment-driven configuration, and structured response handling.
 - **AI Multi-Agent Orchestration System:** Developed a multi-agent system with CrewAI and LiteLLM simulating collaboration between specialized agents (researcher, content creator, writer), featuring dynamic task delegation, memory-based reasoning, and API-enhanced search.
 - **OpenClaw-Based Personal Automation Agent:** Built a personal AI agent with OpenClaw, integrated with WhatsApp and Google services to send emails, schedule meetings, and manage workflows via natural language. Implemented cron-based automation for scheduled and background tasks.
@@ -77,3 +78,4 @@
 - Tableau
 - IBM Data Analysis with Python
 - Stanford University Deep Learning Specialization
+- Claude Academy

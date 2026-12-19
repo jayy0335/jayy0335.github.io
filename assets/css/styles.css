@@ -195,7 +195,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pcard__link::after { content: ""; position: absolute; inset: 0; z-index: 2; }
 .pcard__link:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -3px; border-radius: var(--radius); }
 .pcard:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
-.pcard__media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--surface-2); }
+.pcard__media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface-2); }
 .pcard__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .pcard:hover .pcard__media img { transform: scale(1.05); }
 .pcard__placeholder { position: absolute; inset: 0; display: grid; place-items: center; background:

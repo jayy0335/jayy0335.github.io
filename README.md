@@ -18,7 +18,7 @@ portfolio/
       ├─ profile.jpg
       └─ projects/
          └─ <project-slug>/   # one folder per project (already created)
-            ├─ cover.webp     # main image for the card + modal (16:10)
+            ├─ cover.webp     # main image for the card + modal (16:9)
             ├─ 01.webp        # gallery screenshots
             ├─ 02.webp
             └─ … 08.webp
@@ -29,7 +29,7 @@ portfolio/
 | Item | Rule |
 |---|---|
 | Folder | `assets/images/projects/<slug>/` — the slug must match the one in `data.js` (e.g. `smartcrop-ai`) |
-| Cover | `cover.webp` — **1600×1000 px (16:10)**, < 250 KB |
+| Cover | `cover.webp` — **1600×900 px (16:9)**, < 250 KB |
 | Gallery | `01.webp`, `02.webp`, … (two-digit numbering, **no gaps**, max 08) — < 300 KB each |
 | Format | **WebP** is best. `.jpg` / `.png` also work (same name, only the extension differs) |
 | Naming | lowercase letters, numbers and `-` only — no spaces or capital letters |
